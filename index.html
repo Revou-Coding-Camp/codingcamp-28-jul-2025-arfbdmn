@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mugiwara Pirate - Example Web</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <!-- Header Navigation -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <img src="images/jollyroger.jpg" alt="logo" />
+          <h2>Mugiwara Pirate</h2>
+        </div>
+
+        <nav class="navbar">
+          <ul>
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#profile" class="nav-link">Our Crew</a></li>
+            <li><a href="#Islands" class="nav-link">island</a></li>
+            <li><a href="#contact" class="nav-link">Message Us</a></li>
+          </ul>
+        </nav>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+      <div class="container">
+        <div class="welcome-content">
+          <h1 id="greeting">Hi userName, Welcome To Website</h1>
+          <p>We are here to show you our journey</p>
+          <button class="cta-button" onclick="scrollToSection('profile')">
+            Learn More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="profile-section">
+      <div class="container">
+        <h2 class="section-title">Our Crew</h2>
+
+        <div class="banner-photo">
+          <img src="images/shp.jpg" alt="Mugiwara Crew" />
+        </div>
+
+        <div class="about">
+          <h3>
+            Tentang Kami <q><abbr title="Straw Hat Pirate">SHP</abbr></q>
+          </h3>
+          <p>
+            Kelompok Straw Hat Pirates adalah salah satu entitas bajak laut
+            paling berpengaruh dalam sejarah modern, dengan dampak besar dalam
+            geopolitik laut. Didirikan oleh Monkey D. Luffy di East Blue,
+            kelompok ini berkembang dari kru kecil menjadi kekuatan besar yang
+            mengguncang struktur kekuasaan global, termasuk Pemerintah Dunia dan
+            Empat Kaisar Laut (Yonko).
+            <br />
+            Mereka dikenal bukan hanya karena kekuatan militernya, tetapi karena
+            daya tarik ideologis, loyalitas personal, dan kemampuannya
+            menginspirasi perubahan struktural dalam sistem dunia.
+          </p>
+
+          <div class="stats">
+            <div class="stat-item">
+              <h4>10</h4>
+              <p>Anggota</p>
+            </div>
+            <div class="stat-item">
+              <h4>20+</h4>
+              <p>Pulau Terlewati</p>
+            </div>
+            <div class="stat-item">
+              <h4>5.640+</h4>
+              <p>Anggota Armada Besar</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ideology-asal">
+          <div class="ideology">
+            <h3>Ideologi dan Filosofi</h3>
+            <p>
+              <q
+                >Kami bukan bajak laut biasa. Kami tidak membajak demi emas.
+                Kami menentang ketidakadilan, sekaligus menghindari otoritas
+                yang korup. Dalam dunia yang dikendalikan oleh Pemerintah Dunia,
+                yang menutupi sejarah dan menindas banyak bangsa, Straw Hat
+                menjadi simbol dari pembebasan individual dan hak atas impian.
+                Kami tidak berkhotbah — kami hidup sesuai nilai itu.</q
+              >
+            </p>
+          </div>
+          <div class="asal-usul">
+            <h3>Asal-usul</h3>
+            <p>
+              <q>
+                Straw Hat Pirates dibentuk oleh Monkey D. Luffy di East Blue,
+                lautan yang dulu dianggap terlemah. Ia memulai perjalanannya
+                seorang diri, dengan topi jerami peninggalan sang legendaris
+                Shanks. Kru ini tidak dibentuk karena kekuatan — tapi karena
+                pertemuan jiwa-jiwa yang sejalan: manusia yang membawa luka dan
+                mimpi.
+              </q>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- islands Section -->
+    <section id="Islands" class="islands-section">
+      <div class="container">
+        <h2 class="section-title">Island</h2>
+        <p>Ini Adalah beberapa Pulau yang pernah kami kunjungi</p>
+        <div class="islands-grid">
+          <div class="card">
+            <img src="images/wano kuni.jpg" alt="Wano Kuni" />
+            <h3>Wano Kuni</h3>
+            <p>Negeri Para Samurai</p>
+          </div>
+          <div class="card">
+            <img src="images/water 7.jpg" alt="Water 7" />
+            <h3>Water 7</h3>
+            <p>Kota para Shipwright Terbaik di Dunia</p>
+          </div>
+          <div class="card">
+            <img src="images/egghead.jpg" alt="Egghead" />
+            <h3>Egghead</h3>
+            <p>Pulau dari Masa Depan</p>
+          </div>
+          <div class="card">
+            <img src="images/dressrosa.jpg" alt="Dressrosa" />
+            <h3>Dressrosa</h3>
+            <p>Negeri Boneka dan Kebohongan yang penuh Kebahagiaan</p>
+          </div>
+          <div class="card">
+            <img src="images/Sabaody.jpg" alt="Sabaody Archipelago" />
+            <h3>Sabaody Archipelago</h3>
+            <p>Gerbang Menuju Dunia Baru <q>Shin Sekai</q></p>
+          </div>
+          <div class="card">
+            <img src="images/Thriller Bark.jpg" alt="Thriller Bark" />
+            <h3>Thriller Bark</h3>
+            <p>Pulau Hantu yang Penuh Misteri</p>
+          </div>
+          <div class="card">
+            <img src="images/zou.jpg" alt="Zou" />
+            <h3>Zou</h3>
+            <p>Negeri Suku Mink</p>
+          </div>
+          <div class="card">
+            <img src="images/Alabasta.jpg" alt="Alabasta" />
+            <h3>Alabasta</h3>
+            <p>Negeri Pasir yang penuh Sejarah</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2 class="section-title">Message Us</h2>
+        <div class="contact-content">
+          <div class="contact-form">
+            <form id="messageForm">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+                <span class="error-message" id="nameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+                <span class="error-message" id="emailError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required />
+                <span class="error-message" id="phoneError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+                <span class="error-message" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="submit-button">Send Message</button>
+            </form>
+          </div>
+
+          <div class="contact-info">
+            <h3>Contact Info</h3>
+            <div class="info-item">
+              <strong>Email:</strong> infoshp@mugiwara.co.id
+            </div>
+            <div class="info-item"><strong>Phone:</strong> 0895-1234-5678</div>
+            <div class="info-item">
+              <strong>Address:</strong> Jl. Sudirman No. 123, Jakarta Pusat
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="successModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Message Sent Successfully!</h2>
+        <div id="submittedData"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 PT. Mugiwara.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
